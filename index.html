@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,206 +12,619 @@
     <!-- Fonte do projeto -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Biblioteca de ícones do Google -->
+    <!-- Ícones -->
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-
 </head>
 
 <body>
 
-    <!-- =====================================
-         HEADER - CABEÇALHO ORIGINAL
-    ====================================== -->
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
 
-    <header>
-
-        <div class="logo">
-
-            <a href="#">
-                <img src=".//assets/logo.png" alt="Logo do Animal Planet">
+            <a href="#inicio" class="logo">
+                <img src=".//assets/logo.png" alt="Logo Animal Planet">
             </a>
 
-        </div>
+            <nav>
+                <ul class="nav" id="nav">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#funcionalidades">Recursos</a></li>
+                    <li><a href="#como-funciona">Como funciona</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
 
-        <div class="nome-projeto">
-        </div>
+                    <li class="nav-actions">
+                        <a href="#" class="btn btn-entrar">Entrar</a>
+                        <a href="#" class="btn btn-cadastrar">Cadastrar</a>
+                    </li>
+                </ul>
+            </nav>
 
-        <!-- Botão do menu hamburguer -->
-        <button class="menu-hamburguer" id="menu-hamburguer" aria-label="Abrir menu">
-            ☰
-        </button>
-
-        <nav>
-
-            <ul class="nav" id="nav">
-
-                <li><a href="#">Início</a></li>
-
-                <li><a href="#">Recursos</a></li>
-
-                <li><a href="#">Sobre</a></li>
-
-                <li><a href="#">Benefícios</a></li>
-
-                <li><a href="#">Planos</a></li>
-
-                <li><a href="#">Contato</a></li>
-
-            </ul>
-
-            <div class="acoes">
-
-                <a href="#">Entrar</a>
-
-                <a href="#">Cadastrar</a>
-
+            <div class="actions">
+                <a href="login.html" class="btn btn-entrar">Entrar</a>
+               <a href="cadastro.html" class="btn btn-cadastrar">Cadastrar</a>
             </div>
 
-        </nav>
+            <button class="hamburguer" id="btn-menu">☰</button>
 
+        </div>
     </header>
 
 
-    <!-- =====================================
-         HERO - ANIMAL PLANET
-         Apresentação principal do projeto
-    ====================================== -->
-
+    <!-- HERO -->
     <main>
 
         <section class="hero" id="inicio">
 
-            <!-- Organização das duas colunas -->
             <div class="hero-inner">
 
-
-                <!-- COLUNA DA ESQUERDA: TEXTOS E BOTÕES -->
-
+                <!-- Textos -->
                 <div class="hero-texto">
 
-                    <!-- Etiqueta superior -->
                     <span class="hero-etiqueta">
                         Sistema para Gestão Veterinária
                     </span>
 
-
-                    <!-- Título principal -->
                     <h1 class="hero-titulo">
-
                         Cuidado animal com gestão
-
                         <span>inteligente</span>
-
                     </h1>
 
-
-                    <!-- Descrição do projeto -->
                     <p class="hero-descricao">
-
                         Organize sua clínica veterinária, gerencie
                         atendimentos e acompanhe os cuidados dos
                         seus pacientes em um só lugar.
-
                     </p>
 
-
-                    <!-- Botões principais -->
                     <div class="hero-botoes">
 
-                        <a href="#" class="btn btn-primario btn-grande">
-
+                        <a href="#funcionalidades" class="btn btn-primario btn-grande">
                             Começar agora
-
                         </a>
 
-
-                        <a href="#recursos" class="btn btn-contorno btn-grande">
-
+                        <a href="#funcionalidades" class="btn btn-contorno btn-grande">
                             <span class="material-symbols-outlined">
                                 play_arrow
                             </span>
-
                             Conhecer recursos
-
                         </a>
 
                     </div>
 
-
-                    <!-- Lista com as três vantagens do projeto -->
+                    <!-- VANTAGENS -->
                     <ul class="hero-vantagens">
 
-
-                        <!-- Primeira vantagem -->
                         <li>
-
                             <span class="material-symbols-outlined">
                                 pets
                             </span>
 
                             <p>
-
                                 <strong>Organização</strong>
-
                                 Gestão dos pacientes
-
                             </p>
-
                         </li>
 
-
-                        <!-- Segunda vantagem -->
                         <li>
-
                             <span class="material-symbols-outlined">
                                 calendar_month
                             </span>
 
                             <p>
-
                                 <strong>Praticidade</strong>
-
                                 Controle de consultas
-
                             </p>
-
                         </li>
 
-
-                        <!-- Terceira vantagem -->
                         <li>
-
                             <span class="material-symbols-outlined">
                                 health_and_safety
                             </span>
 
                             <p>
-
                                 <strong>Segurança</strong>
-
                                 Cuidado e eficiência
-
                             </p>
-
                         </li>
-
 
                     </ul>
 
                 </div>
 
-
-                <!-- COLUNA DA DIREITA: IMAGEM DO PROJETO -->
-
+                <!-- IMAGEM ORIGINAL DO SEU PROJETO -->
                 <img
-
                     src="assets/WhatsApp Image 2026-11-10 at 4.35.32 PM.jpeg"
-
-                    alt="Veterinário do Animal Planet, sistema de gestão para clínicas veterinárias, com símbolos de um cachorro e um gato."
-
+                    alt="Animal Planet - sistema de gestão veterinária"
                     class="hero-imagem"
-
                 >
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="secao" id="sobre">
+
+            <div class="container">
+
+                <h2 class="secao-titulo">
+                    Sobre o Animal Planet
+                </h2>
+
+                <div class="sobre-conteudo">
+
+                    <div class="sobre-texto">
+
+                        <p>
+                            O <strong>Animal Planet</strong> é um sistema
+                            desenvolvido para clínicas veterinárias,
+                            oferecendo ferramentas que facilitam a
+                            organização e o gerenciamento dos atendimentos.
+                        </p>
+
+                        <p>
+                            A plataforma busca centralizar informações
+                            importantes sobre os animais, seus responsáveis
+                            e os serviços realizados, proporcionando uma
+                            rotina mais organizada e eficiente.
+                        </p>
+
+                    </div>
+
+                    <ul class="sobre-destaques">
+
+                        <li>
+                            <div class="beneficio-circulo">
+                                <span class="material-symbols-outlined">
+                                    flag
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3>Objetivo</h3>
+                                <p>
+                                    Facilitar a administração e o
+                                    acompanhamento dos pacientes.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="beneficio-circulo">
+                                <span class="material-symbols-outlined">
+                                    pets
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3>Para quem</h3>
+                                <p>
+                                    Clínicas veterinárias e profissionais
+                                    responsáveis pelo cuidado animal.
+                                </p>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FUNCIONALIDADES -->
+        <section class="secao" id="funcionalidades">
+
+            <div class="container">
+
+                <h2 class="secao-titulo">
+                    Funcionalidades
+                </h2>
+
+                <div class="cards">
+
+                    <article class="card">
+
+                        <span class="material-symbols-outlined card-icone">
+                            pets
+                        </span>
+
+                        <h3>Cadastro de Animais</h3>
+
+                        <p>
+                            Registre informações importantes sobre os
+                            animais atendidos pela clínica.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <span class="material-symbols-outlined card-icone">
+                            calendar_month
+                        </span>
+
+                        <h3>Agendamento</h3>
+
+                        <p>
+                            Organize consultas e acompanhe os horários
+                            de atendimento.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <span class="material-symbols-outlined card-icone">
+                            medical_services
+                        </span>
+
+                        <h3>Atendimentos</h3>
+
+                        <p>
+                            Registre os procedimentos e informações
+                            relacionados aos atendimentos.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <span class="material-symbols-outlined card-icone">
+                            folder_open
+                        </span>
+
+                        <h3>Histórico</h3>
+
+                        <p>
+                            Consulte informações e registros anteriores
+                            dos pacientes.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <span class="material-symbols-outlined card-icone">
+                            person
+                        </span>
+
+                        <h3>Responsáveis</h3>
+
+                        <p>
+                            Organize os dados dos responsáveis pelos
+                            animais cadastrados.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMO FUNCIONA -->
+        <section class="secao" id="como-funciona">
+
+            <div class="container">
+
+                <h2 class="secao-titulo">
+                    Como funciona
+                </h2>
+
+                <div class="passos">
+
+                    <div class="passo">
+
+                        <div class="passo-circulo">
+                            <span class="passo-numero">1</span>
+
+                            <span class="material-symbols-outlined">
+                                person_add
+                            </span>
+                        </div>
+
+                        <h3>Cadastre o Paciente</h3>
+
+                        <p>
+                            Registre os dados do animal e de seu responsável.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                    <div class="passo">
+
+                        <div class="passo-circulo">
+                            <span class="passo-numero">2</span>
+
+                            <span class="material-symbols-outlined">
+                                calendar_month
+                            </span>
+                        </div>
+
+                        <h3>Agende a Consulta</h3>
+
+                        <p>
+                            Organize os horários e os atendimentos.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                    <div class="passo">
+
+                        <div class="passo-circulo">
+                            <span class="passo-numero">3</span>
+
+                            <span class="material-symbols-outlined">
+                                medical_services
+                            </span>
+                        </div>
+
+                        <h3>Realize o Atendimento</h3>
+
+                        <p>
+                            Registre os procedimentos realizados.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                    <div class="passo">
+
+                        <div class="passo-circulo">
+                            <span class="passo-numero">4</span>
+
+                            <span class="material-symbols-outlined">
+                                description
+                            </span>
+                        </div>
+
+                        <h3>Consulte o Histórico</h3>
+
+                        <p>
+                            Acompanhe os registros do paciente.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BENEFÍCIOS -->
+        <section class="secao" id="beneficios">
+
+            <div class="container">
+
+                <h2 class="secao-titulo">
+                    Benefícios do Animal Planet
+                </h2>
+
+                <ul class="beneficios">
+
+                    <li>
+
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">
+                                bolt
+                            </span>
+                        </div>
+
+                        <h3>Mais Produtividade</h3>
+
+                        <p>
+                            Organize a rotina e facilite os processos
+                            da clínica.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">
+                                calendar_month
+                            </span>
+                        </div>
+
+                        <h3>Organização</h3>
+
+                        <p>
+                            Mantenha consultas e informações organizadas.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">
+                                favorite
+                            </span>
+                        </div>
+
+                        <h3>Cuidado Animal</h3>
+
+                        <p>
+                            Facilite o acompanhamento dos pacientes.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">
+                                folder
+                            </span>
+                        </div>
+
+                        <h3>Informações Centralizadas</h3>
+
+                        <p>
+                            Tenha os dados importantes em um único lugar.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <div class="beneficio-circulo">
+                            <span class="material-symbols-outlined">
+                                verified_user
+                            </span>
+                        </div>
+
+                        <h3>Eficiência</h3>
+
+                        <p>
+                            Tenha mais praticidade na gestão veterinária.
+                        </p>
+
+                    </li>
+
+                </ul>
+
+
+                <!-- CTA -->
+                <div class="cta">
+
+                    <div class="cta-icone">
+                        <span class="material-symbols-outlined">
+                            pets
+                        </span>
+                    </div>
+
+                    <div class="cta-texto">
+
+                        <h2>Transforme a gestão da sua clínica</h2>
+
+                        <p>
+                            Organize os atendimentos e ofereça
+                            uma rotina mais eficiente.
+                        </p>
+
+                    </div>
+
+                    <a href="#contato" class="btn btn-primario btn-grande">
+                        Conheça o projeto
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="secao" id="contato">
+
+            <div class="container">
+
+                <h2 class="secao-titulo">
+                    Contato
+                </h2>
+
+                <div class="contato-conteudo">
+
+                    <div class="contato-info">
+
+                        <h3>Fale com a gente</h3>
+
+                        <p>
+                            Tem alguma dúvida, sugestão ou deseja
+                            conhecer melhor o Animal Planet?
+                            Envie uma mensagem!
+                        </p>
+
+                        <ul class="contato-lista">
+
+                            <li>
+                                <span class="material-symbols-outlined">
+                                    mail
+                                </span>
+
+                                Entre em contato conosco
+                            </li>
+
+                            <li>
+                                <span class="material-symbols-outlined">
+                                    pets
+                                </span>
+
+                                Sistema de Gestão Veterinária
+                            </li>
+
+                            <li>
+                                <span class="material-symbols-outlined">
+                                    schedule
+                                </span>
+
+                                Atendimento e suporte
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <form class="contato-form" id="form-contato">
+
+                        <label for="nome">Nome</label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            placeholder="Seu nome"
+                            required
+                        >
+
+                        <label for="email">E-mail</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="seu@email.com"
+                            required
+                        >
+
+                        <label for="mensagem">Mensagem</label>
+
+                        <textarea
+                            id="mensagem"
+                            rows="5"
+                            placeholder="Escreva sua mensagem"
+                            required
+                        ></textarea>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primario btn-grande"
+                        >
+                            Enviar mensagem
+                        </button>
+
+                        <p class="form-aviso" id="form-aviso"></p>
+
+                    </form>
+
+                </div>
 
             </div>
 
@@ -221,24 +633,97 @@
     </main>
 
 
-    <!-- =====================================
-         JAVASCRIPT - MENU HAMBURGUER ORIGINAL
-    ====================================== -->
+    <!-- FOOTER -->
+    <footer class="footer">
 
-    <script>
+        <div class="container footer-colunas">
 
-        const menuHamburguer = document.getElementById("menu-hamburguer");
+            <div class="footer-sobre">
 
-        const nav = document.querySelector("nav");
+                <a href="#inicio" class="footer-logo">
 
-        menuHamburguer.addEventListener("click", function () {
+                    <img src=".//assets/logo.png" alt="Animal Planet">
 
-            nav.classList.toggle("active");
+                    <span>ANIMAL PLANET</span>
 
-        });
+                </a>
 
-    </script>
+                <p>
+                    Sistema de gestão veterinária desenvolvido
+                    para facilitar o cuidado e a organização
+                    dos atendimentos.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Navegação</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#funcionalidades">Recursos</a></li>
+                    <li><a href="#como-funciona">Como funciona</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h3>Recursos</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#funcionalidades">Cadastro de Animais</a></li>
+                    <li><a href="#funcionalidades">Agendamento</a></li>
+                    <li><a href="#funcionalidades">Atendimentos</a></li>
+                    <li><a href="#funcionalidades">Histórico</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-contato">
+
+                <h3>Contato</h3>
+
+                <a href="#contato">
+                    <span class="material-symbols-outlined">mail</span>
+                    Fale conosco
+                </a>
+
+                <a href="#contato">
+                    <span class="material-symbols-outlined">pets</span>
+                    Animal Planet
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-copyright">
+
+            <p>
+                © <span id="ano"></span> Animal Planet.
+                Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
 
 </body>
-
 </html>
