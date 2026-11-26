@@ -1380,3 +1380,65 @@ a {
         font-size: 13px;
     }
 }
+
+
+
+/* LOGO ANIMAL PLANET - TELA DE CADASTRO E LOGIN 
+.acesso-logo {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+    line-height: 1.2;
+}*/
+
+/* LOGO ANIMAL PLANET NO CADASTRO */
+.acesso-logo img {
+    width: 170px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 35px;
+}
+
+
+
+/* PADRONIZAÇÃO DOS CAMPOS DE CADASTRO */
+.pagina-acesso .acesso-form input:not([type="checkbox"]),
+.pagina-acesso .acesso-form select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #DCDCDC;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: #333333;
+    outline: none;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+}
+
+/* EFEITO AO CLICAR */
+.pagina-acesso .acesso-form input:focus,
+.pagina-acesso .acesso-form select:focus {
+    border-color: #1646A0;
+}
+
+/* LABELS */
+.pagina-acesso .acesso-form label:not(.checkbox) {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* CHECKBOX */
+.pagina-acesso .acesso-form input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}

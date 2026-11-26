@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar conta | Animal Planet</title>
+
+    <!-- Mesmo CSS do projeto -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte do Animal Planet -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body class="pagina-acesso">
+
+    <!-- TELA DE ACESSO -->
+    <main class="acesso">
+
+        <!-- PAINEL AZUL DA ESQUERDA -->
+        <aside class="acesso-painel">
+
+            <a href="index.html" class="acesso-logo">
+                 <img src="assets/logo.png" alt="Logo Animal Planet">
+            </a>
+
+            <h2>Cuide melhor dos seus pacientes!</h2>
+
+            <p>
+                Crie sua conta e tenha uma gestão veterinária
+                mais organizada, prática e inteligente.
+            </p>
+
+            <ul class="acesso-vantagens">
+
+                <li>
+                    <span class="material-symbols-outlined">
+                        pets
+                    </span>
+                    Cadastro de animais
+                </li>
+
+                <li>
+                    <span class="material-symbols-outlined">
+                        calendar_month
+                    </span>
+                    Agendamento de consultas
+                </li>
+
+                <li>
+                    <span class="material-symbols-outlined">
+                        health_and_safety
+                    </span>
+                    Histórico e cuidados veterinários
+                </li>
+
+            </ul>
+
+        </aside>
+
+
+        <!-- ÁREA DO FORMULÁRIO -->
+        <section class="acesso-conteudo">
+
+            <!-- VOLTAR AO INÍCIO -->
+            <a href="index.html" class="acesso-voltar">
+
+                <span class="material-symbols-outlined">
+                    arrow_back
+                </span>
+
+                Voltar ao início
+
+            </a>
+
+
+            <!-- CARD DE CADASTRO -->
+            <div class="acesso-card">
+
+                <h1>Criar conta</h1>
+
+                <p class="acesso-subtitulo">
+                    É rápido e gratuito.
+                </p>
+
+
+                <!-- FORMULÁRIO -->
+                <form class="acesso-form">
+
+                    <!-- NOME -->
+                    <label for="nome">
+                        Nome completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Seu nome completo"
+                        required
+                    >
+
+
+                    <!-- E-MAIL -->
+                    <label for="email">
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seu@email.com"
+                        required
+                    >
+
+
+                    <!-- CLÍNICA -->
+                    <label for="clinica">
+                        Nome da clínica veterinária
+                    </label>
+
+                    <input
+                        type="text"
+                        id="clinica"
+                        name="clinica"
+                        placeholder="Nome da sua clínica"
+                        required
+                    >
+
+
+                    <!-- FUNÇÃO -->
+                    <label for="funcao">
+                        Qual sua função na clínica?
+                    </label>
+
+                    <select id="funcao" name="funcao" required>
+
+                        <option value="">
+                            Selecione
+                        </option>
+
+                        <option value="veterinario">
+                            Médico(a) veterinário(a)
+                        </option>
+
+                        <option value="recepcionista">
+                            Recepcionista
+                        </option>
+
+                        <option value="auxiliar">
+                            Auxiliar veterinário
+                        </option>
+
+                        <option value="administrador">
+                            Administrador(a)
+                        </option>
+
+                        <option value="outro">
+                            Outro
+                        </option>
+
+                    </select>
+
+
+                    <!-- SENHA -->
+                    <label for="senha">
+                        Senha
+                    </label>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        placeholder="Mínimo de 6 caracteres"
+                        minlength="6"
+                        required
+                    >
+
+
+                    <!-- CONFIRMAR SENHA -->
+                    <label for="confirmar-senha">
+                        Confirmar senha
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmar-senha"
+                        name="confirmar-senha"
+                        placeholder="Digite a senha novamente"
+                        minlength="6"
+                        required
+                    >
+
+
+                    <!-- TERMOS DE USO -->
+                    <label class="checkbox">
+
+                        <input
+                            type="checkbox"
+                            id="termos"
+                            name="termos"
+                            required
+                        >
+
+                        Li e aceito os
+                        <a href="#">Termos de Uso</a>
+
+                    </label>
+
+
+                    <!-- BOTÃO CADASTRAR -->
+                    <button
+                        type="submit"
+                        class="btn btn-primario btn-grande"
+                    >
+                        Criar conta
+                    </button>
+
+                </form>
+
+
+                <!-- LINK PARA LOGIN -->
+                <p class="acesso-trocar">
+                    Já tem conta?
+                    <a href="login.html">Entrar</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
