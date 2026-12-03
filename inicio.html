@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | Animal Planet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="inicio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body class="inicio-sistema">
+    <header class="inicio-header">
+        <a href="index.html" class="inicio-logo">
+            <img src="assets/logo.png" alt="Animal Planet">
+        </a>
+        <div class="inicio-header-acoes">
+            <span class="inicio-status"><span></span> Área do usuário</span>
+            <button type="button" id="btn-sair" class="inicio-sair">
+                <span class="material-symbols-outlined">logout</span>
+                Sair
+            </button>
+        </div>
+    </header>
+
+    <main class="inicio-container">
+        <section class="inicio-boas-vindas">
+            <div>
+                <span class="inicio-etiqueta">PAINEL PRINCIPAL</span>
+                <h1>Olá, <span id="nome-usuario">usuário</span>!</h1>
+                <p>Bem-vindo ao Animal Planet. Aqui começa a organização da sua rotina veterinária.</p>
+            </div>
+            <div class="inicio-pata material-symbols-outlined">pets</div>
+        </section>
+
+        <section class="inicio-banner-imagem" aria-label="Ilustração dos serviços veterinários do Animal Planet">
+            <img src="assets/Veterinária.webp" alt="Dois veterinários cuidando de um cachorro e um gato. Ilustração sobre consultas, vacinação e cuidados veterinários.">
+        </section>
+
+        <section class="inicio-perfil">
+            <div class="inicio-secao-titulo">
+                <span class="material-symbols-outlined">account_circle</span>
+                <h2>Meu perfil</h2>
+            </div>
+            <div class="inicio-perfil-grid">
+                <div class="inicio-info">
+                    <span>E-mail</span>
+                    <strong id="email-usuario">Carregando...</strong>
+                </div>
+                <div class="inicio-info">
+                    <span>Clínica</span>
+                    <strong id="clinica-usuario">Carregando...</strong>
+                </div>
+                <div class="inicio-info">
+                    <span>Função</span>
+                    <strong id="funcao-usuario">Carregando...</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="inicio-recursos">
+            <div class="inicio-secao-titulo">
+                <span class="material-symbols-outlined">dashboard</span>
+                <h2>Recursos do sistema</h2>
+            </div>
+            <div class="inicio-cards">
+                <a class="inicio-card" href="#painel-animais">
+                    <span class="material-symbols-outlined">pets</span>
+                    <h3>Cadastro de animais</h3>
+                    <p>Acesse a área de recursos para organizar os dados dos pacientes.</p>
+                    <span class="inicio-card-link">Acessar recursos <span class="material-symbols-outlined">arrow_forward</span></span>
+                </a>
+                <a class="inicio-card" href="#painel-calendario">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <h3>Agendamentos</h3>
+                    <p>Conheça a funcionalidade de organização das consultas.</p>
+                    <span class="inicio-card-link">Acessar recursos <span class="material-symbols-outlined">arrow_forward</span></span>
+                </a>
+                <a class="inicio-card" href="#painel-atendimentos">
+                    <span class="material-symbols-outlined">medical_services</span>
+                    <h3>Atendimentos</h3>
+                    <p>Encontre os recursos apresentados para a rotina de atendimento.</p>
+                    <span class="inicio-card-link">Acessar recursos <span class="material-symbols-outlined">arrow_forward</span></span>
+                </a>
+                <a class="inicio-card" href="#painel-historico">
+                    <span class="material-symbols-outlined">history</span>
+                    <h3>Histórico</h3>
+                    <p>Veja a proposta de acompanhamento das informações dos pacientes.</p>
+                    <span class="inicio-card-link">Acessar recursos <span class="material-symbols-outlined">arrow_forward</span></span>
+                </a>
+            </div>
+        </section>
+
+        <section class="painel-funcionalidade" id="painel-animais">
+            <div class="inicio-secao-titulo">
+                <span class="material-symbols-outlined">pets</span>
+                <h2>Cadastro de animais</h2>
+            </div>
+            <p class="painel-descricao">Cadastre e acompanhe os pacientes da clínica.</p>
+            <form id="form-animal" class="painel-formulario">
+                <div class="painel-campo"><label for="animal-nome">Nome do animal</label><input id="animal-nome" required maxlength="100" placeholder="Ex.: Luna"></div>
+                <div class="painel-campo"><label for="animal-especie">Espécie</label><select id="animal-especie" required><option value="">Selecione</option><option value="Cão">Cão</option><option value="Gato">Gato</option><option value="Ave">Ave</option><option value="Outro">Outro</option></select></div>
+                <div class="painel-campo"><label for="animal-raca">Raça</label><input id="animal-raca" maxlength="100" placeholder="Raça (opcional)"></div>
+                <div class="painel-campo"><label for="animal-nascimento">Data de nascimento</label><input id="animal-nascimento" type="date"></div>
+                <div class="painel-campo"><label for="animal-tutor">Nome do tutor</label><input id="animal-tutor" required maxlength="120" placeholder="Nome do responsável"></div>
+                <div class="painel-campo"><label for="animal-telefone">Telefone do tutor</label><input id="animal-telefone" maxlength="30" placeholder="Telefone (opcional)"></div>
+                <div class="painel-campo painel-campo-largo"><label for="animal-observacoes">Observações</label><textarea id="animal-observacoes" rows="2" placeholder="Informações importantes sobre o animal"></textarea></div>
+                <div class="painel-acoes"><button class="painel-botao" type="submit">Salvar animal</button><p class="painel-mensagem" id="mensagem-animal" role="status"></p></div>
+            </form>
+            <div class="painel-tabela-area"><h3>Animais cadastrados</h3><div class="painel-tabela-scroll"><table class="painel-tabela"><thead><tr><th>Animal</th><th>Espécie</th><th>Tutor</th><th>Telefone</th><th>Ações</th></tr></thead><tbody id="lista-animais"><tr><td colspan="5">Carregando...</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="painel-funcionalidade" id="painel-calendario">
+            <div class="inicio-secao-titulo"><span class="material-symbols-outlined">calendar_month</span><h2>Calendário e agendamentos</h2></div>
+            <p class="painel-descricao">Organize as consultas e visualize os compromissos da clínica.</p>
+            <div class="calendario-layout">
+                <div class="calendario-bloco">
+                    <div class="calendario-cabecalho"><button type="button" id="mes-anterior" aria-label="Mês anterior">‹</button><h3 id="mes-atual">Calendário</h3><button type="button" id="proximo-mes" aria-label="Próximo mês">›</button></div>
+                    <div class="calendario-grade" id="calendario-grade"></div>
+                    <p class="calendario-legenda"><span></span> Dia com agendamento</p>
+                </div>
+                <form id="form-agendamento" class="painel-formulario calendario-formulario">
+                    <h3>Novo agendamento</h3>
+                    <div class="painel-campo painel-campo-largo"><label for="agendamento-animal">Animal</label><select id="agendamento-animal" required><option value="">Cadastre ou selecione um animal</option></select></div>
+                    <div class="painel-campo"><label for="agendamento-data">Data</label><input id="agendamento-data" type="date" required></div>
+                    <div class="painel-campo"><label for="agendamento-hora">Horário</label><input id="agendamento-hora" type="time" required></div>
+                    <div class="painel-campo painel-campo-largo"><label for="agendamento-motivo">Motivo da consulta</label><input id="agendamento-motivo" required maxlength="180" placeholder="Ex.: consulta de rotina"></div>
+                    <div class="painel-acoes"><button class="painel-botao" type="submit">Agendar consulta</button><p class="painel-mensagem" id="mensagem-agendamento" role="status"></p></div>
+                </form>
+            </div>
+            <div class="painel-tabela-area"><h3>Próximos agendamentos</h3><div class="painel-tabela-scroll"><table class="painel-tabela"><thead><tr><th>Data</th><th>Horário</th><th>Animal</th><th>Motivo</th><th>Status</th><th>Ações</th></tr></thead><tbody id="lista-agendamentos"><tr><td colspan="6">Carregando...</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="painel-funcionalidade" id="painel-atendimentos">
+            <div class="inicio-secao-titulo"><span class="material-symbols-outlined">medical_services</span><h2>Atendimentos</h2></div>
+            <p class="painel-descricao">Registre as consultas realizadas e os procedimentos feitos.</p>
+            <form id="form-atendimento" class="painel-formulario">
+                <div class="painel-campo"><label for="atendimento-animal">Animal</label><select id="atendimento-animal" required><option value="">Selecione um animal</option></select></div>
+                <div class="painel-campo"><label for="atendimento-data">Data do atendimento</label><input id="atendimento-data" type="date" required></div>
+                <div class="painel-campo painel-campo-largo"><label for="atendimento-descricao">Descrição do atendimento</label><textarea id="atendimento-descricao" rows="2" required placeholder="Relate o atendimento realizado"></textarea></div>
+                <div class="painel-campo"><label for="atendimento-diagnostico">Diagnóstico</label><textarea id="atendimento-diagnostico" rows="2" placeholder="Diagnóstico (opcional)"></textarea></div>
+                <div class="painel-campo"><label for="atendimento-tratamento">Tratamento / procedimento</label><textarea id="atendimento-tratamento" rows="2" placeholder="Tratamento (opcional)"></textarea></div>
+                <div class="painel-acoes"><button class="painel-botao" type="submit">Salvar atendimento</button><p class="painel-mensagem" id="mensagem-atendimento" role="status"></p></div>
+            </form>
+            <div class="painel-tabela-area"><h3>Atendimentos registrados</h3><div class="painel-tabela-scroll"><table class="painel-tabela"><thead><tr><th>Data</th><th>Animal</th><th>Descrição</th><th>Diagnóstico</th><th>Tratamento</th></tr></thead><tbody id="lista-atendimentos"><tr><td colspan="5">Carregando...</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="painel-funcionalidade" id="painel-historico">
+            <div class="inicio-secao-titulo"><span class="material-symbols-outlined">history</span><h2>Histórico dos animais</h2></div>
+            <p class="painel-descricao">Consulte os agendamentos e atendimentos registrados para cada paciente.</p>
+            <div class="historico-filtro"><label for="historico-animal">Selecionar animal</label><select id="historico-animal"><option value="">Todos os animais</option></select></div>
+            <div id="lista-historico" class="historico-lista"><p>Carregando histórico...</p></div>
+        </section>
+
+        <a class="inicio-voltar" href="index.html">
+            <span class="material-symbols-outlined">arrow_back</span>
+            Voltar ao site
+        </a>
+    </main>
+
+    <footer class="inicio-footer">
+        <p>© <span id="ano-inicio"></span> Animal Planet. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById("ano-inicio").textContent = new Date().getFullYear();
+    </script>
+    <script type="module" src="supabase.js"></script>
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>

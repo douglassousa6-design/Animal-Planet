@@ -89,7 +89,7 @@
 
 
                 <!-- FORMULÁRIO -->
-                <form class="acesso-form">
+                <form class="acesso-form" id="form-cadastro">
 
                     <!-- NOME -->
                     <label for="nome">
@@ -98,7 +98,7 @@
 
                     <input
                         type="text"
-                        id="nome"
+                        id="nome-completo"
                         name="nome"
                         placeholder="Seu nome completo"
                         required
@@ -235,6 +235,9 @@
         </section>
 
     </main>
+
+    <!-- INTEGRAÇÃO COM SUPABASE -->
+    <script type="module" src="supabase.js"></script>
 
 </body>
 </html>
