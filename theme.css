@@ -1,0 +1,179 @@
+
+/* Tema global do Animal Planet: a preferência vale em todas as páginas. */
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 9px 12px;
+    border: 1px solid var(--theme-toggle-border, #dbe3ef);
+    border-radius: 10px;
+    background: var(--theme-toggle-bg, #ffffff);
+    color: var(--theme-toggle-color, #173f82);
+    font: 600 13px 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background .2s, color .2s, border-color .2s, transform .2s;
+}
+.theme-toggle:hover { transform: translateY(-1px); }
+.theme-toggle .material-symbols-outlined { font-size: 21px; }
+.theme-toggle-float {
+    position: fixed;
+    z-index: 300;
+    top: 18px;
+    right: 20px;
+    box-shadow: 0 4px 18px rgba(20, 40, 70, .12);
+}
+.pagina-acesso .theme-toggle-float { top: 18px; right: 20px; }
+@media (max-width: 600px) {
+    .theme-toggle { min-width: 40px; min-height: 40px; padding: 8px; }
+    .theme-toggle-float { top: 12px; right: 12px; }
+}
+
+/* Tema escuro: página inicial, acesso e componentes compartilhados. */
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --texto-principal: #e5eaf2;
+    --texto-secundario: #aab6c8;
+    --cor-borda: #344256;
+    --cor-fundo: #111827;
+    --fundo-suave: #1b2638;
+    --theme-toggle-border: #475569;
+    --theme-toggle-bg: #263449;
+    --theme-toggle-color: #f8fafc;
+}
+html[data-theme="dark"] body {
+    background: #111827;
+    color: #e5eaf2;
+}
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .footer,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .passo,
+html[data-theme="dark"] .sobre-destaques li,
+html[data-theme="dark"] .beneficios li,
+html[data-theme="dark"] .contato-form,
+html[data-theme="dark"] .acesso-conteudo,
+html[data-theme="dark"] .acesso-card {
+    background-color: #1b2638;
+    color: #e5eaf2;
+    border-color: #344256;
+}
+html[data-theme="dark"] .nav,
+html[data-theme="dark"] .nav.ativo {
+    background-color: #1b2638;
+}
+html[data-theme="dark"] .nav a,
+html[data-theme="dark"] .footer a,
+html[data-theme="dark"] .acesso-voltar,
+html[data-theme="dark"] .acesso-trocar,
+html[data-theme="dark"] .acesso-opcoes,
+html[data-theme="dark"] .acesso-form label {
+    color: #d5deeb;
+}
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .secao,
+html[data-theme="dark"] .contato-conteudo,
+html[data-theme="dark"] .pagina-acesso,
+html[data-theme="dark"] .acesso {
+    background-color: #111827;
+}
+html[data-theme="dark"] .hero-descricao,
+html[data-theme="dark"] .sobre-texto p,
+html[data-theme="dark"] .card p,
+html[data-theme="dark"] .passo p,
+html[data-theme="dark"] .beneficios p,
+html[data-theme="dark"] .contato-info > p,
+html[data-theme="dark"] .acesso-subtitulo,
+html[data-theme="dark"] .acesso-painel p {
+    color: #b8c4d6;
+}
+html[data-theme="dark"] .secao-titulo,
+html[data-theme="dark"] .sobre-destaques h3,
+html[data-theme="dark"] .card h3,
+html[data-theme="dark"] .passo h3,
+html[data-theme="dark"] .beneficios h3,
+html[data-theme="dark"] .contato-info h3,
+html[data-theme="dark"] .acesso-card h1 {
+    color: #f1f5f9;
+}
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+    background-color: #111c2d;
+    color: #e5eaf2;
+    border-color: #475569;
+}
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder { color: #94a3b8; }
+html[data-theme="dark"] .footer-copyright { border-color: #344256; color: #aab6c8; }
+
+/* Tema escuro do painel principal e de todos os seus módulos. */
+html[data-theme="dark"] .inicio-sistema {
+    background: #111827;
+    color: #e5eaf2;
+}
+html[data-theme="dark"] .inicio-header,
+html[data-theme="dark"] .inicio-info,
+html[data-theme="dark"] .inicio-card,
+html[data-theme="dark"] .painel-funcionalidade,
+html[data-theme="dark"] .painel-formulario,
+html[data-theme="dark"] .painel-tabela-area,
+html[data-theme="dark"] .calendario-bloco,
+html[data-theme="dark"] .calendario-formulario,
+html[data-theme="dark"] .historico-item {
+    background: #1b2638;
+    color: #e5eaf2;
+    border-color: #344256;
+}
+html[data-theme="dark"] .inicio-header { box-shadow: 0 3px 18px rgba(0,0,0,.22); }
+html[data-theme="dark"] .inicio-navegacao a,
+html[data-theme="dark"] .inicio-status,
+html[data-theme="dark"] .inicio-info span,
+html[data-theme="dark"] .inicio-card p,
+html[data-theme="dark"] .painel-descricao,
+html[data-theme="dark"] .painel-campo label,
+html[data-theme="dark"] .historico-filtro label,
+html[data-theme="dark"] .inicio-footer p,
+html[data-theme="dark"] .inicio-redes a {
+    color: #c2cede;
+}
+html[data-theme="dark"] .inicio-secao-titulo h2,
+html[data-theme="dark"] .inicio-info strong,
+html[data-theme="dark"] .inicio-card h3,
+html[data-theme="dark"] .painel-formulario h3,
+html[data-theme="dark"] .painel-tabela-area h3,
+html[data-theme="dark"] .calendario-cabecalho h3,
+html[data-theme="dark"] .historico-item strong,
+html[data-theme="dark"] .historico-item p {
+    color: #f1f5f9;
+}
+html[data-theme="dark"] .painel-campo input,
+html[data-theme="dark"] .painel-campo select,
+html[data-theme="dark"] .painel-campo textarea,
+html[data-theme="dark"] .historico-filtro select,
+html[data-theme="dark"] .painel-tabela {
+    background: #111c2d;
+    color: #e5eaf2;
+    border-color: #475569;
+}
+html[data-theme="dark"] .painel-tabela th { background: #263449; color: #e5eaf2; }
+html[data-theme="dark"] .painel-tabela td { border-color: #344256; color: #d5deeb; }
+html[data-theme="dark"] .calendario-dia { background: #263449; color: #e5eaf2; }
+html[data-theme="dark"] .calendario-dia.vazio { background: transparent; }
+html[data-theme="dark"] .calendario-dia.hoje { border-color: #60a5fa; }
+html[data-theme="dark"] .calendario-dia.com-evento { background: #174477; }
+html[data-theme="dark"] .calendario-dia.selecionado { background: #1d4ed8; color: #fff; }
+html[data-theme="dark"] .inicio-footer { border-color: #344256; }
+html[data-theme="dark"] .inicio-menu-toggle { color: #dbeafe; }
+@media (max-width: 900px) {
+    html[data-theme="dark"] .inicio-navegacao {
+        background: #1b2638;
+        border-color: #344256;
+        box-shadow: 0 12px 18px rgba(0,0,0,.28);
+    }
+    html[data-theme="dark"] .inicio-navegacao a { border-color: #344256; }
+}
+
+.header-inner > .theme-toggle { flex-shrink: 0; }

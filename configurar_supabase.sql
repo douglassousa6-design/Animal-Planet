@@ -75,3 +75,7 @@ with check (
           and animais.user_id = auth.uid()
     )
 );
+
+
+-- Atualiza o cache da API do Supabase após criar/alterar as tabelas.
+notify pgrst, 'reload schema';

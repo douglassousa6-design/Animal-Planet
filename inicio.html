@@ -8,14 +8,32 @@
     <link rel="stylesheet" href="inicio.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="theme.css">
 </head>
 <body class="inicio-sistema">
     <header class="inicio-header">
         <a href="index.html" class="inicio-logo">
             <img src="assets/logo.png" alt="Animal Planet">
         </a>
+
+        <button type="button" class="inicio-menu-toggle" id="inicio-menu-toggle"
+                aria-label="Abrir menu de navegação" aria-expanded="false"
+                aria-controls="inicio-navegacao">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+
+        <nav class="inicio-navegacao" id="inicio-navegacao" aria-label="Navegação principal">
+            <a href="#painel-animais">Animais</a>
+            <a href="#painel-atendimentos">Atendimentos</a>
+            <a href="#painel-calendario">Calendário</a>
+            <a href="#painel-historico">Histórico</a>
+            <a href="#painel-perfil">Meu perfil</a>
+        </nav>
+
         <div class="inicio-header-acoes">
-            <span class="inicio-status"><span></span> Área do usuário</span>
+            <a class="inicio-status" href="#painel-perfil" aria-label="Ir para meu perfil">
+                <span></span><strong id="nome-usuario-cabecalho">Meu perfil</strong>
+            </a>
             <button type="button" id="btn-sair" class="inicio-sair">
                 <span class="material-symbols-outlined">logout</span>
                 Sair
@@ -37,7 +55,7 @@
             <img src="assets/Veterinária.webp" alt="Dois veterinários cuidando de um cachorro e um gato. Ilustração sobre consultas, vacinação e cuidados veterinários.">
         </section>
 
-        <section class="inicio-perfil">
+        <section class="inicio-perfil" id="painel-perfil">
             <div class="inicio-secao-titulo">
                 <span class="material-symbols-outlined">account_circle</span>
                 <h2>Meu perfil</h2>
@@ -99,7 +117,7 @@
             <p class="painel-descricao">Cadastre e acompanhe os pacientes da clínica.</p>
             <form id="form-animal" class="painel-formulario">
                 <div class="painel-campo"><label for="animal-nome">Nome do animal</label><input id="animal-nome" required maxlength="100" placeholder="Ex.: Luna"></div>
-                <div class="painel-campo"><label for="animal-especie">Espécie</label><select id="animal-especie" required><option value="">Selecione</option><option value="Cão">Cão</option><option value="Gato">Gato</option><option value="Ave">Ave</option><option value="Outro">Outro</option></select></div>
+                <div class="painel-campo"><label for="animal-especie">Espécie</label><select id="animal-especie" required><option value="">Selecione</option><option value="Cão">Cachorro</option><option value="Gato">Gato</option></select></div>
                 <div class="painel-campo"><label for="animal-raca">Raça</label><input id="animal-raca" maxlength="100" placeholder="Raça (opcional)"></div>
                 <div class="painel-campo"><label for="animal-nascimento">Data de nascimento</label><input id="animal-nascimento" type="date"></div>
                 <div class="painel-campo"><label for="animal-tutor">Nome do tutor</label><input id="animal-tutor" required maxlength="120" placeholder="Nome do responsável"></div>
@@ -160,12 +178,43 @@
 
     <footer class="inicio-footer">
         <p>© <span id="ano-inicio"></span> Animal Planet. Todos os direitos reservados.</p>
+        <div class="inicio-redes" aria-label="Redes do desenvolvedor">
+            <a href="https://www.instagram.com/olokodougg/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do desenvolvedor">
+                <span class="material-symbols-outlined">photo_camera</span> Instagram
+            </a>
+            <a href="https://github.com/douglassousa6-design" target="_blank" rel="noopener noreferrer" aria-label="GitHub do desenvolvedor">
+                <span class="material-symbols-outlined">code</span> GitHub
+            </a>
+        </div>
     </footer>
 
+
+    <script>
+        const menuBotao = document.getElementById("inicio-menu-toggle");
+        const menuNavegacao = document.getElementById("inicio-navegacao");
+        if (menuBotao && menuNavegacao) {
+            menuBotao.addEventListener("click", () => {
+                const aberto = menuBotao.getAttribute("aria-expanded") === "true";
+                menuBotao.setAttribute("aria-expanded", String(!aberto));
+                menuBotao.setAttribute("aria-label", aberto ? "Abrir menu de navegação" : "Fechar menu de navegação");
+                menuNavegacao.classList.toggle("menu-aberto", !aberto);
+                menuBotao.querySelector(".material-symbols-outlined").textContent = aberto ? "menu" : "close";
+            });
+            menuNavegacao.querySelectorAll("a").forEach((link) => {
+                link.addEventListener("click", () => {
+                    menuBotao.setAttribute("aria-expanded", "false");
+                    menuBotao.setAttribute("aria-label", "Abrir menu de navegação");
+                    menuNavegacao.classList.remove("menu-aberto");
+                    menuBotao.querySelector(".material-symbols-outlined").textContent = "menu";
+                });
+            });
+        }
+    </script>
     <script>
         document.getElementById("ano-inicio").textContent = new Date().getFullYear();
     </script>
     <script type="module" src="supabase.js"></script>
     <script type="module" src="dashboard.js"></script>
+    <script src="theme.js"></script>
 </body>
 </html>

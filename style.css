@@ -1442,3 +1442,7 @@ a {
     width: auto;
     margin-right: 6px;
 }
+
+
+/* Links das redes do desenvolvedor adicionados ao rodapé */
+.footer-contato a .material-symbols-outlined { vertical-align: middle; margin-right: 5px; }

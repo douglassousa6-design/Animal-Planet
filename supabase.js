@@ -27,6 +27,7 @@ function mostrarMensagem(formulario, mensagem, sucesso = false) {
     aviso.style.color = sucesso ? "#15803D" : "#DC2626";
 }
 
+
 // =====================================
 // CADASTRO DE USUÁRIO
 // =====================================
@@ -100,7 +101,6 @@ if (formularioCadastro) {
 
         formularioCadastro.reset();
 
-        // Se o Supabase não exigir confirmação por e-mail, abre a tela inicial.
         if (data.session) {
             window.location.href = "inicio.html";
         }
@@ -160,6 +160,11 @@ if (nomeUsuario) {
         const perfil = usuario.user_metadata || {};
 
         nomeUsuario.textContent = perfil.nome_completo || usuario.email || "Usuário";
+
+        const nomeCabecalho = document.getElementById("nome-usuario-cabecalho");
+        if (nomeCabecalho) {
+            nomeCabecalho.textContent = (perfil.nome_completo || usuario.email || "Meu perfil").trim().split(/\\s+/)[0];
+        }
 
         const emailUsuario = document.getElementById("email-usuario");
         const clinicaUsuario = document.getElementById("clinica-usuario");
